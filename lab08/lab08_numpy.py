@@ -56,3 +56,36 @@ print("shape:", fragment.shape)
 corner = matrix[-2:, -2:]
 print("Правый нижний угол:\n", corner)
 print("shape:", corner.shape)
+
+print("\nЗадание 5. Изменение срезов")
+vector = np.array([10, 20, 30, 40, 50])
+vector[1:4] = 0
+print("Пример с вектором:", vector)
+
+small_matrix = np.arange(1, 10).reshape(3, 3)
+small_matrix[0, :] = -1
+small_matrix[1:, 1:] = 9
+print("Пример с матрицей:\n", small_matrix)
+
+# copy() создаёт отдельный массив: правки не затронут исходный hours.
+changed_hours = hours.copy()
+changed_hours[2:5] = 99
+changed_hours[::2] = -1
+print("Изменённый hours:", changed_hours)
+print("Исходный hours:", hours)
+
+changed_matrix = matrix.copy()
+changed_matrix[1, :] = 0
+changed_matrix[:, -1] = -1
+changed_matrix[1:4, 1:4] = 100
+print("Изменённая матрица:\n", changed_matrix)
+print("Исходная матрица:\n", matrix)
+
+print("\nЗадание 6. Изменение формы")
+numbers = np.arange(12)
+# В форме (3, 4) ровно 12 мест, а (5, 3) требует 15 элементов.
+table = numbers.reshape(3, 4)
+transposed = table.T
+print("numbers.shape:", numbers.shape)
+print("table.shape:", table.shape)
+print("transposed.shape:", transposed.shape)
