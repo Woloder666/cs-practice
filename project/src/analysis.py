@@ -41,6 +41,8 @@ def main():
         lines.append(f"  {year}: {mass:.2f}")
     difference = species["Gentoo"] - species["Adelie"]
     lines.append(f"Разница средних Gentoo и Adelie: {difference:.2f} г")
+    mass_per_mm = [row["mass"] / row["flipper"] for row in rows]
+    lines.append(f"Среднее отношение массы к длине ласта: {mean(mass_per_mm):.2f} г/мм")
     text = "\n".join(lines) + "\n"
     print(text, end="")
     results = PROJECT / "results"
