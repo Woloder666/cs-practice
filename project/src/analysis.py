@@ -1,5 +1,7 @@
 from pathlib import Path
 
+import numpy as np
+
 from load_data import load_data
 
 
@@ -18,6 +20,21 @@ def mean_mass_by(rows, field):
             groups[key] = []
         groups[key].append(row["mass"])
     return {key: mean(groups[key]) for key in sorted(groups)}
+
+
+def numpy_report(rows):
+    values = np.array([row["mass"] for row in rows])
+    table = np.array([[row["mass"], row["flipper"]] for row in rows])
+    above_average = values[values > values.mean()]
+    return [
+        "",
+        "NumPy:",
+        f"Форма массива массы: {values.shape}",
+        f"Среднее и максимум массы: {values.mean():.2f} и {values.max():.2f} г",
+        f"Наблюдений с массой выше среднего: {len(above_average)}",
+        f"Форма таблицы (масса, длина ласта): {table.shape}",
+        f"Первые три строки и два столбца:\n{table[:3, :2]}",
+    ]
 
 
 def main():
@@ -43,6 +60,7 @@ def main():
     lines.append(f"Разница средних Gentoo и Adelie: {difference:.2f} г")
     mass_per_mm = [row["mass"] / row["flipper"] for row in rows]
     lines.append(f"Среднее отношение массы к длине ласта: {mean(mass_per_mm):.2f} г/мм")
+    lines.extend(numpy_report(rows))
     text = "\n".join(lines) + "\n"
     print(text, end="")
     results = PROJECT / "results"
