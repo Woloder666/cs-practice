@@ -35,6 +35,12 @@ def main():
     lines.append("Средняя масса по видам, г:")
     for name, mass in species.items():
         lines.append(f"  {name}: {mass:.2f}")
+    years = mean_mass_by(rows, "year")
+    lines.append("Средняя масса по годам, г:")
+    for year, mass in years.items():
+        lines.append(f"  {year}: {mass:.2f}")
+    difference = species["Gentoo"] - species["Adelie"]
+    lines.append(f"Разница средних Gentoo и Adelie: {difference:.2f} г")
     text = "\n".join(lines) + "\n"
     print(text, end="")
     results = PROJECT / "results"
