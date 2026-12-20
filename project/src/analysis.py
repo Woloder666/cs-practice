@@ -3,6 +3,7 @@ from pathlib import Path
 import numpy as np
 
 from load_data import load_data
+from plot_data import draw_charts
 
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -66,6 +67,7 @@ def main():
     results = PROJECT / "results"
     results.mkdir(exist_ok=True)
     (results / "answers.txt").write_text(text, encoding="utf-8")
+    draw_charts(rows, years, species, PROJECT / "charts")
 
 
 if __name__ == "__main__":

@@ -23,3 +23,16 @@ def draw_charts(rows, years, species, folder):
     ax.set_ylim(bottom=0)
     save_chart(fig, ax, folder, "02_by_species.png",
                "Средняя масса пингвинов по видам", "Вид", "Средняя масса, г")
+
+    masses = [row["mass"] for row in rows]
+    flippers = [row["flipper"] for row in rows]
+
+    fig, ax = plt.subplots()
+    ax.hist(masses, bins=10, edgecolor="white")
+    save_chart(fig, ax, folder, "03_mass_histogram.png",
+               "Распределение массы пингвинов", "Масса, г", "Число наблюдений")
+
+    fig, ax = plt.subplots()
+    ax.scatter(flippers, masses, alpha=0.55)
+    save_chart(fig, ax, folder, "04_flipper_and_mass.png",
+               "Длина ласта и масса пингвинов", "Длина ласта, мм", "Масса, г")
