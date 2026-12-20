@@ -10,6 +10,16 @@ def mean(values):
     return sum(values) / len(values)
 
 
+def mean_mass_by(rows, field):
+    groups = {}
+    for row in rows:
+        key = row[field]
+        if key not in groups:
+            groups[key] = []
+        groups[key].append(row["mass"])
+    return {key: mean(groups[key]) for key in sorted(groups)}
+
+
 def main():
     total, rows = load_data(PROJECT / "data" / "source.csv")
     average = mean([row["mass"] for row in rows])
@@ -19,6 +29,12 @@ def main():
         f"Строк с пропусками: {total - len(rows)}",
         f"Средняя масса: {average:.2f} г",
     ]
+    species = mean_mass_by(rows, "species")
+    leader = max(species, key=species.get)
+    lines.append(f"Вид с максимальной средней массой: {leader} ({species[leader]:.2f} г)")
+    lines.append("Средняя масса по видам, г:")
+    for name, mass in species.items():
+        lines.append(f"  {name}: {mass:.2f}")
     text = "\n".join(lines) + "\n"
     print(text, end="")
     results = PROJECT / "results"
