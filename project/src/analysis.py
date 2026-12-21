@@ -1,19 +1,18 @@
 from pathlib import Path
-
 import numpy as np
-
+import matplotlib.pyplot as plt
 from load_data import load_data
-from plot_data import draw_charts
 
-
-PROJECT = Path(__file__).resolve().parents[1]
+folder = Path(__file__).parent.parent
+(folder / "results").mkdir(exist_ok=True)
+(folder / "charts").mkdir(exist_ok=True)
 
 
 def mean(values):
     return sum(values) / len(values)
 
 
-def mean_mass_by(rows, field):
+def mean_by(rows, field):
     groups = {}
     for row in rows:
         key = row[field]
@@ -23,52 +22,67 @@ def mean_mass_by(rows, field):
     return {key: mean(groups[key]) for key in sorted(groups)}
 
 
-def numpy_report(rows):
-    values = np.array([row["mass"] for row in rows])
-    table = np.array([[row["mass"], row["flipper"]] for row in rows])
-    above_average = values[values > values.mean()]
-    return [
-        "",
-        "NumPy:",
-        f"Форма массива массы: {values.shape}",
-        f"Среднее и максимум массы: {values.mean():.2f} и {values.max():.2f} г",
-        f"Наблюдений с массой выше среднего: {len(above_average)}",
-        f"Форма таблицы (масса, длина ласта): {table.shape}",
-        f"Первые три строки и два столбца:\n{table[:3, :2]}",
-    ]
+def group_text(groups):
+    text = ""
+    for name, mass in groups.items():
+        text += f"  {name}: {mass:.2f}\n"
+    return text.strip("\n")
 
 
-def main():
-    total, rows = load_data(PROJECT / "data" / "source.csv")
-    average = mean([row["mass"] for row in rows])
-    lines = [
-        f"Прочитано строк: {total}",
-        f"Использовано строк: {len(rows)}",
-        f"Строк с пропусками: {total - len(rows)}",
-        f"Средняя масса: {average:.2f} г",
-    ]
-    species = mean_mass_by(rows, "species")
-    leader = max(species, key=species.get)
-    lines.append(f"Вид с максимальной средней массой: {leader} ({species[leader]:.2f} г)")
-    lines.append("Средняя масса по видам, г:")
-    for name, mass in species.items():
-        lines.append(f"  {name}: {mass:.2f}")
-    years = mean_mass_by(rows, "year")
-    lines.append("Средняя масса по годам, г:")
-    for year, mass in years.items():
-        lines.append(f"  {year}: {mass:.2f}")
-    difference = species["Gentoo"] - species["Adelie"]
-    lines.append(f"Разница средних Gentoo и Adelie: {difference:.2f} г")
-    mass_per_mm = [row["mass"] / row["flipper"] for row in rows]
-    lines.append(f"Среднее отношение массы к длине ласта: {mean(mass_per_mm):.2f} г/мм")
-    lines.extend(numpy_report(rows))
-    text = "\n".join(lines) + "\n"
-    print(text, end="")
-    results = PROJECT / "results"
-    results.mkdir(exist_ok=True)
-    (results / "answers.txt").write_text(text, encoding="utf-8")
-    draw_charts(rows, years, species, PROJECT / "charts")
+def save(ax, name, title, x, y):
+    ax.set(title=title, xlabel=x, ylabel=y)
+    fig = ax.figure
+    fig.savefig(folder / "charts" / name, dpi=160, bbox_inches="tight")
+    plt.close(fig)
 
 
-if __name__ == "__main__":
-    main()
+total, rows = load_data(folder / "data/source.csv")
+species = mean_by(rows, "species")
+years = mean_by(rows, "year")
+leader = max(species, key=species.get)
+difference = species["Gentoo"] - species["Adelie"]
+ratios = [row["mass"] / row["flipper"] for row in rows]
+
+table = np.array([[row["mass"], row["flipper"]] for row in rows])
+values = table[:, 0]
+above_average = values[values > values.mean()]
+
+text = f"""Прочитано строк: {total}
+Использовано строк: {len(rows)}
+Строк с пропусками: {total - len(rows)}
+Средняя масса: {mean(values):.2f} г
+Вид с максимальной средней массой: {leader} ({species[leader]:.2f} г)
+Средняя масса по видам, г:
+{group_text(species)}
+Средняя масса по годам, г:
+{group_text(years)}
+Разница средних Gentoo и Adelie: {difference:.2f} г
+Среднее отношение массы к длине ласта: {mean(ratios):.2f} г/мм
+
+NumPy:
+Форма массива массы: {values.shape}
+Среднее и максимум массы: {values.mean():.2f} и {values.max():.2f} г
+Наблюдений с массой выше среднего: {len(above_average)}
+Форма таблицы (масса, длина ласта): {table.shape}
+Первые три строки и два столбца:
+{table[:3, :2]}
+"""
+print(text, end="")
+(folder / "results/answers.txt").write_text(text, encoding="utf-8")
+
+fig, ax = plt.subplots()
+ax.plot(list(years), list(years.values()), marker="o")
+save(ax, "01_by_year.png", "Средняя масса пингвинов по годам", "Год", "Средняя масса, г")
+
+fig, ax = plt.subplots()
+ax.bar(list(species), list(species.values()))
+ax.set_ylim(bottom=0)
+save(ax, "02_by_species.png", "Средняя масса пингвинов по видам", "Вид", "Средняя масса, г")
+
+fig, ax = plt.subplots()
+ax.hist(values, bins=10, edgecolor="white")
+save(ax, "03_mass_histogram.png", "Распределение массы пингвинов", "Масса, г", "Число наблюдений")
+
+fig, ax = plt.subplots()
+ax.scatter(table[:, 1], values, alpha=0.55)
+save(ax, "04_flipper_and_mass.png", "Длина ласта и масса пингвинов", "Длина ласта, мм", "Масса, г")
