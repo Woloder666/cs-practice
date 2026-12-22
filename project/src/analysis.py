@@ -48,5 +48,19 @@ text += f"""
 for year in sorted(years):
     text += f"{year}: {years[year]:.2f}\n"
 
+values = np.array([row["world_million"] for row in games])
+table = np.array([[row["na_million"], row["eu_million"]] for row in games])
+above_average = values[values > values.mean()]
+
+text += f"""
+NumPy. Мировые продажи одной версии, млн копий
+Форма массива: {values.shape}
+Среднее: {values.mean():.2f}
+Максимум: {values.max():.2f}
+Версий с продажами выше среднего: {len(above_average)}
+Форма таблицы (Северная Америка, Европа): {table.shape}
+Первые три строки:
+{table[:3, :2]}
+"""
 print(text, end="")
 (folder / "results/answers.txt").write_text(text, encoding="utf-8")
