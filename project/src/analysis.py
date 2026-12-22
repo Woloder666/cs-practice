@@ -64,3 +64,19 @@ NumPy. Мировые продажи одной версии, млн копий
 """
 print(text, end="")
 (folder / "results/answers.txt").write_text(text, encoding="utf-8")
+
+
+def save(fig, ax, name, title, x, y):
+    ax.set(title=title, xlabel=x, ylabel=y)
+    ax.set_axisbelow(True)
+    ax.grid(axis="y", alpha=0.2)
+    fig.savefig(folder / "charts" / name, dpi=160, bbox_inches="tight")
+    plt.close(fig)
+
+
+fig, ax = plt.subplots()
+dates = sorted(years)
+ax.plot(dates, [years[year] for year in dates], marker="o", color="teal")
+ax.set_xticks(dates[::3])
+save(fig, ax, "01_by_year.png", "Продажи игр Take-Two по году выхода версии",
+     "Год выхода версии", "Продажи за всё время в архиве, млн копий")
