@@ -80,3 +80,11 @@ ax.plot(dates, [years[year] for year in dates], marker="o", color="teal")
 ax.set_xticks(dates[::3])
 save(fig, ax, "01_by_year.png", "Продажи игр Take-Two по году выхода версии",
      "Год выхода версии", "Продажи за всё время в архиве, млн копий")
+
+fig, ax = plt.subplots()
+bars = ax.bar(["GTA V (2013)\nПервые 24 часа", "GTA VI (2026)\nДень релиза"],
+              [gta5, gta6], color=["teal", "#aa3668"], width=0.55)
+ax.bar_label(bars, fmt="%.1f", padding=4)
+ax.set_ylim(0, gta6 * 1.15)
+save(fig, ax, "02_gta_launch.png", "GTA V и GTA VI на старте продаж",
+     "Игра и период сравнения", "Розничные продажи, млн долларов США")
