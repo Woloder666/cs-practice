@@ -35,12 +35,17 @@ GTA VI за день релиза: {gta6:.1f}
 """
 
 years = sales_by(games, "year")
+gta = [row for row in games if row["game"] == "Grand Theft Auto V"]
+gta_years = sales_by(gta, "year")
+share = gta_years[2013] / years[2013] * 100
 platforms = sales_by(games, "platform")
 best = max(platforms, key=platforms.get)
 regional = [row["na_million"] + row["eu_million"] for row in games]
 
 text += f"""
 Архив Take-Two: {len(games)} версий игр, продажи в млн копий
+Продажи версий GTA V 2013 года: {gta_years[2013]:.2f}
+Доля GTA V среди релизов издателя 2013 года: {share:.1f}%
 Лидирующая платформа: {best} ({platforms[best]:.2f})
 Средние продажи в Северной Америке и Европе вместе: {mean(regional):.2f}
 Мировые продажи по году выхода версии (не по году покупки):
@@ -96,12 +101,13 @@ save(fig, ax, "03_sales_histogram.png", "Распределение продаж
 
 fig, ax = plt.subplots()
 ax.scatter(table[:, 0], table[:, 1], alpha=0.55, color="teal", label="Версии игр Take-Two")
-gta = [row for row in games if row["game"] == "Grand Theft Auto V"]
 for row in gta:
     x, y = row["na_million"], row["eu_million"]
     ax.scatter(x, y, color="#aa3668")
-    ax.annotate("GTA V " + row["platform"], (x, y), xytext=(5, 5), textcoords="offset points")
-ax.margins(0.18)
+    ax.annotate("GTA V " + row["platform"], (x, y), xytext=(5, 5),
+                textcoords="offset points", backgroundcolor="white", fontsize=9)
+ax.set_xlim(0, 13)
+ax.set_ylim(0, 11)
 ax.legend()
 save(fig, ax, "04_regions.png", "Продажи версий игр по регионам",
      "Северная Америка, млн копий", "Европа, млн копий")
