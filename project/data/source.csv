@@ -1,345 +1,415 @@
-species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year
-Adelie,Torgersen,39.1,18.7,181,3750,male,2007
-Adelie,Torgersen,39.5,17.4,186,3800,female,2007
-Adelie,Torgersen,40.3,18,195,3250,female,2007
-Adelie,Torgersen,NA,NA,NA,NA,NA,2007
-Adelie,Torgersen,36.7,19.3,193,3450,female,2007
-Adelie,Torgersen,39.3,20.6,190,3650,male,2007
-Adelie,Torgersen,38.9,17.8,181,3625,female,2007
-Adelie,Torgersen,39.2,19.6,195,4675,male,2007
-Adelie,Torgersen,34.1,18.1,193,3475,NA,2007
-Adelie,Torgersen,42,20.2,190,4250,NA,2007
-Adelie,Torgersen,37.8,17.1,186,3300,NA,2007
-Adelie,Torgersen,37.8,17.3,180,3700,NA,2007
-Adelie,Torgersen,41.1,17.6,182,3200,female,2007
-Adelie,Torgersen,38.6,21.2,191,3800,male,2007
-Adelie,Torgersen,34.6,21.1,198,4400,male,2007
-Adelie,Torgersen,36.6,17.8,185,3700,female,2007
-Adelie,Torgersen,38.7,19,195,3450,female,2007
-Adelie,Torgersen,42.5,20.7,197,4500,male,2007
-Adelie,Torgersen,34.4,18.4,184,3325,female,2007
-Adelie,Torgersen,46,21.5,194,4200,male,2007
-Adelie,Biscoe,37.8,18.3,174,3400,female,2007
-Adelie,Biscoe,37.7,18.7,180,3600,male,2007
-Adelie,Biscoe,35.9,19.2,189,3800,female,2007
-Adelie,Biscoe,38.2,18.1,185,3950,male,2007
-Adelie,Biscoe,38.8,17.2,180,3800,male,2007
-Adelie,Biscoe,35.3,18.9,187,3800,female,2007
-Adelie,Biscoe,40.6,18.6,183,3550,male,2007
-Adelie,Biscoe,40.5,17.9,187,3200,female,2007
-Adelie,Biscoe,37.9,18.6,172,3150,female,2007
-Adelie,Biscoe,40.5,18.9,180,3950,male,2007
-Adelie,Dream,39.5,16.7,178,3250,female,2007
-Adelie,Dream,37.2,18.1,178,3900,male,2007
-Adelie,Dream,39.5,17.8,188,3300,female,2007
-Adelie,Dream,40.9,18.9,184,3900,male,2007
-Adelie,Dream,36.4,17,195,3325,female,2007
-Adelie,Dream,39.2,21.1,196,4150,male,2007
-Adelie,Dream,38.8,20,190,3950,male,2007
-Adelie,Dream,42.2,18.5,180,3550,female,2007
-Adelie,Dream,37.6,19.3,181,3300,female,2007
-Adelie,Dream,39.8,19.1,184,4650,male,2007
-Adelie,Dream,36.5,18,182,3150,female,2007
-Adelie,Dream,40.8,18.4,195,3900,male,2007
-Adelie,Dream,36,18.5,186,3100,female,2007
-Adelie,Dream,44.1,19.7,196,4400,male,2007
-Adelie,Dream,37,16.9,185,3000,female,2007
-Adelie,Dream,39.6,18.8,190,4600,male,2007
-Adelie,Dream,41.1,19,182,3425,male,2007
-Adelie,Dream,37.5,18.9,179,2975,NA,2007
-Adelie,Dream,36,17.9,190,3450,female,2007
-Adelie,Dream,42.3,21.2,191,4150,male,2007
-Adelie,Biscoe,39.6,17.7,186,3500,female,2008
-Adelie,Biscoe,40.1,18.9,188,4300,male,2008
-Adelie,Biscoe,35,17.9,190,3450,female,2008
-Adelie,Biscoe,42,19.5,200,4050,male,2008
-Adelie,Biscoe,34.5,18.1,187,2900,female,2008
-Adelie,Biscoe,41.4,18.6,191,3700,male,2008
-Adelie,Biscoe,39,17.5,186,3550,female,2008
-Adelie,Biscoe,40.6,18.8,193,3800,male,2008
-Adelie,Biscoe,36.5,16.6,181,2850,female,2008
-Adelie,Biscoe,37.6,19.1,194,3750,male,2008
-Adelie,Biscoe,35.7,16.9,185,3150,female,2008
-Adelie,Biscoe,41.3,21.1,195,4400,male,2008
-Adelie,Biscoe,37.6,17,185,3600,female,2008
-Adelie,Biscoe,41.1,18.2,192,4050,male,2008
-Adelie,Biscoe,36.4,17.1,184,2850,female,2008
-Adelie,Biscoe,41.6,18,192,3950,male,2008
-Adelie,Biscoe,35.5,16.2,195,3350,female,2008
-Adelie,Biscoe,41.1,19.1,188,4100,male,2008
-Adelie,Torgersen,35.9,16.6,190,3050,female,2008
-Adelie,Torgersen,41.8,19.4,198,4450,male,2008
-Adelie,Torgersen,33.5,19,190,3600,female,2008
-Adelie,Torgersen,39.7,18.4,190,3900,male,2008
-Adelie,Torgersen,39.6,17.2,196,3550,female,2008
-Adelie,Torgersen,45.8,18.9,197,4150,male,2008
-Adelie,Torgersen,35.5,17.5,190,3700,female,2008
-Adelie,Torgersen,42.8,18.5,195,4250,male,2008
-Adelie,Torgersen,40.9,16.8,191,3700,female,2008
-Adelie,Torgersen,37.2,19.4,184,3900,male,2008
-Adelie,Torgersen,36.2,16.1,187,3550,female,2008
-Adelie,Torgersen,42.1,19.1,195,4000,male,2008
-Adelie,Torgersen,34.6,17.2,189,3200,female,2008
-Adelie,Torgersen,42.9,17.6,196,4700,male,2008
-Adelie,Torgersen,36.7,18.8,187,3800,female,2008
-Adelie,Torgersen,35.1,19.4,193,4200,male,2008
-Adelie,Dream,37.3,17.8,191,3350,female,2008
-Adelie,Dream,41.3,20.3,194,3550,male,2008
-Adelie,Dream,36.3,19.5,190,3800,male,2008
-Adelie,Dream,36.9,18.6,189,3500,female,2008
-Adelie,Dream,38.3,19.2,189,3950,male,2008
-Adelie,Dream,38.9,18.8,190,3600,female,2008
-Adelie,Dream,35.7,18,202,3550,female,2008
-Adelie,Dream,41.1,18.1,205,4300,male,2008
-Adelie,Dream,34,17.1,185,3400,female,2008
-Adelie,Dream,39.6,18.1,186,4450,male,2008
-Adelie,Dream,36.2,17.3,187,3300,female,2008
-Adelie,Dream,40.8,18.9,208,4300,male,2008
-Adelie,Dream,38.1,18.6,190,3700,female,2008
-Adelie,Dream,40.3,18.5,196,4350,male,2008
-Adelie,Dream,33.1,16.1,178,2900,female,2008
-Adelie,Dream,43.2,18.5,192,4100,male,2008
-Adelie,Biscoe,35,17.9,192,3725,female,2009
-Adelie,Biscoe,41,20,203,4725,male,2009
-Adelie,Biscoe,37.7,16,183,3075,female,2009
-Adelie,Biscoe,37.8,20,190,4250,male,2009
-Adelie,Biscoe,37.9,18.6,193,2925,female,2009
-Adelie,Biscoe,39.7,18.9,184,3550,male,2009
-Adelie,Biscoe,38.6,17.2,199,3750,female,2009
-Adelie,Biscoe,38.2,20,190,3900,male,2009
-Adelie,Biscoe,38.1,17,181,3175,female,2009
-Adelie,Biscoe,43.2,19,197,4775,male,2009
-Adelie,Biscoe,38.1,16.5,198,3825,female,2009
-Adelie,Biscoe,45.6,20.3,191,4600,male,2009
-Adelie,Biscoe,39.7,17.7,193,3200,female,2009
-Adelie,Biscoe,42.2,19.5,197,4275,male,2009
-Adelie,Biscoe,39.6,20.7,191,3900,female,2009
-Adelie,Biscoe,42.7,18.3,196,4075,male,2009
-Adelie,Torgersen,38.6,17,188,2900,female,2009
-Adelie,Torgersen,37.3,20.5,199,3775,male,2009
-Adelie,Torgersen,35.7,17,189,3350,female,2009
-Adelie,Torgersen,41.1,18.6,189,3325,male,2009
-Adelie,Torgersen,36.2,17.2,187,3150,female,2009
-Adelie,Torgersen,37.7,19.8,198,3500,male,2009
-Adelie,Torgersen,40.2,17,176,3450,female,2009
-Adelie,Torgersen,41.4,18.5,202,3875,male,2009
-Adelie,Torgersen,35.2,15.9,186,3050,female,2009
-Adelie,Torgersen,40.6,19,199,4000,male,2009
-Adelie,Torgersen,38.8,17.6,191,3275,female,2009
-Adelie,Torgersen,41.5,18.3,195,4300,male,2009
-Adelie,Torgersen,39,17.1,191,3050,female,2009
-Adelie,Torgersen,44.1,18,210,4000,male,2009
-Adelie,Torgersen,38.5,17.9,190,3325,female,2009
-Adelie,Torgersen,43.1,19.2,197,3500,male,2009
-Adelie,Dream,36.8,18.5,193,3500,female,2009
-Adelie,Dream,37.5,18.5,199,4475,male,2009
-Adelie,Dream,38.1,17.6,187,3425,female,2009
-Adelie,Dream,41.1,17.5,190,3900,male,2009
-Adelie,Dream,35.6,17.5,191,3175,female,2009
-Adelie,Dream,40.2,20.1,200,3975,male,2009
-Adelie,Dream,37,16.5,185,3400,female,2009
-Adelie,Dream,39.7,17.9,193,4250,male,2009
-Adelie,Dream,40.2,17.1,193,3400,female,2009
-Adelie,Dream,40.6,17.2,187,3475,male,2009
-Adelie,Dream,32.1,15.5,188,3050,female,2009
-Adelie,Dream,40.7,17,190,3725,male,2009
-Adelie,Dream,37.3,16.8,192,3000,female,2009
-Adelie,Dream,39,18.7,185,3650,male,2009
-Adelie,Dream,39.2,18.6,190,4250,male,2009
-Adelie,Dream,36.6,18.4,184,3475,female,2009
-Adelie,Dream,36,17.8,195,3450,female,2009
-Adelie,Dream,37.8,18.1,193,3750,male,2009
-Adelie,Dream,36,17.1,187,3700,female,2009
-Adelie,Dream,41.5,18.5,201,4000,male,2009
-Gentoo,Biscoe,46.1,13.2,211,4500,female,2007
-Gentoo,Biscoe,50,16.3,230,5700,male,2007
-Gentoo,Biscoe,48.7,14.1,210,4450,female,2007
-Gentoo,Biscoe,50,15.2,218,5700,male,2007
-Gentoo,Biscoe,47.6,14.5,215,5400,male,2007
-Gentoo,Biscoe,46.5,13.5,210,4550,female,2007
-Gentoo,Biscoe,45.4,14.6,211,4800,female,2007
-Gentoo,Biscoe,46.7,15.3,219,5200,male,2007
-Gentoo,Biscoe,43.3,13.4,209,4400,female,2007
-Gentoo,Biscoe,46.8,15.4,215,5150,male,2007
-Gentoo,Biscoe,40.9,13.7,214,4650,female,2007
-Gentoo,Biscoe,49,16.1,216,5550,male,2007
-Gentoo,Biscoe,45.5,13.7,214,4650,female,2007
-Gentoo,Biscoe,48.4,14.6,213,5850,male,2007
-Gentoo,Biscoe,45.8,14.6,210,4200,female,2007
-Gentoo,Biscoe,49.3,15.7,217,5850,male,2007
-Gentoo,Biscoe,42,13.5,210,4150,female,2007
-Gentoo,Biscoe,49.2,15.2,221,6300,male,2007
-Gentoo,Biscoe,46.2,14.5,209,4800,female,2007
-Gentoo,Biscoe,48.7,15.1,222,5350,male,2007
-Gentoo,Biscoe,50.2,14.3,218,5700,male,2007
-Gentoo,Biscoe,45.1,14.5,215,5000,female,2007
-Gentoo,Biscoe,46.5,14.5,213,4400,female,2007
-Gentoo,Biscoe,46.3,15.8,215,5050,male,2007
-Gentoo,Biscoe,42.9,13.1,215,5000,female,2007
-Gentoo,Biscoe,46.1,15.1,215,5100,male,2007
-Gentoo,Biscoe,44.5,14.3,216,4100,NA,2007
-Gentoo,Biscoe,47.8,15,215,5650,male,2007
-Gentoo,Biscoe,48.2,14.3,210,4600,female,2007
-Gentoo,Biscoe,50,15.3,220,5550,male,2007
-Gentoo,Biscoe,47.3,15.3,222,5250,male,2007
-Gentoo,Biscoe,42.8,14.2,209,4700,female,2007
-Gentoo,Biscoe,45.1,14.5,207,5050,female,2007
-Gentoo,Biscoe,59.6,17,230,6050,male,2007
-Gentoo,Biscoe,49.1,14.8,220,5150,female,2008
-Gentoo,Biscoe,48.4,16.3,220,5400,male,2008
-Gentoo,Biscoe,42.6,13.7,213,4950,female,2008
-Gentoo,Biscoe,44.4,17.3,219,5250,male,2008
-Gentoo,Biscoe,44,13.6,208,4350,female,2008
-Gentoo,Biscoe,48.7,15.7,208,5350,male,2008
-Gentoo,Biscoe,42.7,13.7,208,3950,female,2008
-Gentoo,Biscoe,49.6,16,225,5700,male,2008
-Gentoo,Biscoe,45.3,13.7,210,4300,female,2008
-Gentoo,Biscoe,49.6,15,216,4750,male,2008
-Gentoo,Biscoe,50.5,15.9,222,5550,male,2008
-Gentoo,Biscoe,43.6,13.9,217,4900,female,2008
-Gentoo,Biscoe,45.5,13.9,210,4200,female,2008
-Gentoo,Biscoe,50.5,15.9,225,5400,male,2008
-Gentoo,Biscoe,44.9,13.3,213,5100,female,2008
-Gentoo,Biscoe,45.2,15.8,215,5300,male,2008
-Gentoo,Biscoe,46.6,14.2,210,4850,female,2008
-Gentoo,Biscoe,48.5,14.1,220,5300,male,2008
-Gentoo,Biscoe,45.1,14.4,210,4400,female,2008
-Gentoo,Biscoe,50.1,15,225,5000,male,2008
-Gentoo,Biscoe,46.5,14.4,217,4900,female,2008
-Gentoo,Biscoe,45,15.4,220,5050,male,2008
-Gentoo,Biscoe,43.8,13.9,208,4300,female,2008
-Gentoo,Biscoe,45.5,15,220,5000,male,2008
-Gentoo,Biscoe,43.2,14.5,208,4450,female,2008
-Gentoo,Biscoe,50.4,15.3,224,5550,male,2008
-Gentoo,Biscoe,45.3,13.8,208,4200,female,2008
-Gentoo,Biscoe,46.2,14.9,221,5300,male,2008
-Gentoo,Biscoe,45.7,13.9,214,4400,female,2008
-Gentoo,Biscoe,54.3,15.7,231,5650,male,2008
-Gentoo,Biscoe,45.8,14.2,219,4700,female,2008
-Gentoo,Biscoe,49.8,16.8,230,5700,male,2008
-Gentoo,Biscoe,46.2,14.4,214,4650,NA,2008
-Gentoo,Biscoe,49.5,16.2,229,5800,male,2008
-Gentoo,Biscoe,43.5,14.2,220,4700,female,2008
-Gentoo,Biscoe,50.7,15,223,5550,male,2008
-Gentoo,Biscoe,47.7,15,216,4750,female,2008
-Gentoo,Biscoe,46.4,15.6,221,5000,male,2008
-Gentoo,Biscoe,48.2,15.6,221,5100,male,2008
-Gentoo,Biscoe,46.5,14.8,217,5200,female,2008
-Gentoo,Biscoe,46.4,15,216,4700,female,2008
-Gentoo,Biscoe,48.6,16,230,5800,male,2008
-Gentoo,Biscoe,47.5,14.2,209,4600,female,2008
-Gentoo,Biscoe,51.1,16.3,220,6000,male,2008
-Gentoo,Biscoe,45.2,13.8,215,4750,female,2008
-Gentoo,Biscoe,45.2,16.4,223,5950,male,2008
-Gentoo,Biscoe,49.1,14.5,212,4625,female,2009
-Gentoo,Biscoe,52.5,15.6,221,5450,male,2009
-Gentoo,Biscoe,47.4,14.6,212,4725,female,2009
-Gentoo,Biscoe,50,15.9,224,5350,male,2009
-Gentoo,Biscoe,44.9,13.8,212,4750,female,2009
-Gentoo,Biscoe,50.8,17.3,228,5600,male,2009
-Gentoo,Biscoe,43.4,14.4,218,4600,female,2009
-Gentoo,Biscoe,51.3,14.2,218,5300,male,2009
-Gentoo,Biscoe,47.5,14,212,4875,female,2009
-Gentoo,Biscoe,52.1,17,230,5550,male,2009
-Gentoo,Biscoe,47.5,15,218,4950,female,2009
-Gentoo,Biscoe,52.2,17.1,228,5400,male,2009
-Gentoo,Biscoe,45.5,14.5,212,4750,female,2009
-Gentoo,Biscoe,49.5,16.1,224,5650,male,2009
-Gentoo,Biscoe,44.5,14.7,214,4850,female,2009
-Gentoo,Biscoe,50.8,15.7,226,5200,male,2009
-Gentoo,Biscoe,49.4,15.8,216,4925,male,2009
-Gentoo,Biscoe,46.9,14.6,222,4875,female,2009
-Gentoo,Biscoe,48.4,14.4,203,4625,female,2009
-Gentoo,Biscoe,51.1,16.5,225,5250,male,2009
-Gentoo,Biscoe,48.5,15,219,4850,female,2009
-Gentoo,Biscoe,55.9,17,228,5600,male,2009
-Gentoo,Biscoe,47.2,15.5,215,4975,female,2009
-Gentoo,Biscoe,49.1,15,228,5500,male,2009
-Gentoo,Biscoe,47.3,13.8,216,4725,NA,2009
-Gentoo,Biscoe,46.8,16.1,215,5500,male,2009
-Gentoo,Biscoe,41.7,14.7,210,4700,female,2009
-Gentoo,Biscoe,53.4,15.8,219,5500,male,2009
-Gentoo,Biscoe,43.3,14,208,4575,female,2009
-Gentoo,Biscoe,48.1,15.1,209,5500,male,2009
-Gentoo,Biscoe,50.5,15.2,216,5000,female,2009
-Gentoo,Biscoe,49.8,15.9,229,5950,male,2009
-Gentoo,Biscoe,43.5,15.2,213,4650,female,2009
-Gentoo,Biscoe,51.5,16.3,230,5500,male,2009
-Gentoo,Biscoe,46.2,14.1,217,4375,female,2009
-Gentoo,Biscoe,55.1,16,230,5850,male,2009
-Gentoo,Biscoe,44.5,15.7,217,4875,NA,2009
-Gentoo,Biscoe,48.8,16.2,222,6000,male,2009
-Gentoo,Biscoe,47.2,13.7,214,4925,female,2009
-Gentoo,Biscoe,NA,NA,NA,NA,NA,2009
-Gentoo,Biscoe,46.8,14.3,215,4850,female,2009
-Gentoo,Biscoe,50.4,15.7,222,5750,male,2009
-Gentoo,Biscoe,45.2,14.8,212,5200,female,2009
-Gentoo,Biscoe,49.9,16.1,213,5400,male,2009
-Chinstrap,Dream,46.5,17.9,192,3500,female,2007
-Chinstrap,Dream,50,19.5,196,3900,male,2007
-Chinstrap,Dream,51.3,19.2,193,3650,male,2007
-Chinstrap,Dream,45.4,18.7,188,3525,female,2007
-Chinstrap,Dream,52.7,19.8,197,3725,male,2007
-Chinstrap,Dream,45.2,17.8,198,3950,female,2007
-Chinstrap,Dream,46.1,18.2,178,3250,female,2007
-Chinstrap,Dream,51.3,18.2,197,3750,male,2007
-Chinstrap,Dream,46,18.9,195,4150,female,2007
-Chinstrap,Dream,51.3,19.9,198,3700,male,2007
-Chinstrap,Dream,46.6,17.8,193,3800,female,2007
-Chinstrap,Dream,51.7,20.3,194,3775,male,2007
-Chinstrap,Dream,47,17.3,185,3700,female,2007
-Chinstrap,Dream,52,18.1,201,4050,male,2007
-Chinstrap,Dream,45.9,17.1,190,3575,female,2007
-Chinstrap,Dream,50.5,19.6,201,4050,male,2007
-Chinstrap,Dream,50.3,20,197,3300,male,2007
-Chinstrap,Dream,58,17.8,181,3700,female,2007
-Chinstrap,Dream,46.4,18.6,190,3450,female,2007
-Chinstrap,Dream,49.2,18.2,195,4400,male,2007
-Chinstrap,Dream,42.4,17.3,181,3600,female,2007
-Chinstrap,Dream,48.5,17.5,191,3400,male,2007
-Chinstrap,Dream,43.2,16.6,187,2900,female,2007
-Chinstrap,Dream,50.6,19.4,193,3800,male,2007
-Chinstrap,Dream,46.7,17.9,195,3300,female,2007
-Chinstrap,Dream,52,19,197,4150,male,2007
-Chinstrap,Dream,50.5,18.4,200,3400,female,2008
-Chinstrap,Dream,49.5,19,200,3800,male,2008
-Chinstrap,Dream,46.4,17.8,191,3700,female,2008
-Chinstrap,Dream,52.8,20,205,4550,male,2008
-Chinstrap,Dream,40.9,16.6,187,3200,female,2008
-Chinstrap,Dream,54.2,20.8,201,4300,male,2008
-Chinstrap,Dream,42.5,16.7,187,3350,female,2008
-Chinstrap,Dream,51,18.8,203,4100,male,2008
-Chinstrap,Dream,49.7,18.6,195,3600,male,2008
-Chinstrap,Dream,47.5,16.8,199,3900,female,2008
-Chinstrap,Dream,47.6,18.3,195,3850,female,2008
-Chinstrap,Dream,52,20.7,210,4800,male,2008
-Chinstrap,Dream,46.9,16.6,192,2700,female,2008
-Chinstrap,Dream,53.5,19.9,205,4500,male,2008
-Chinstrap,Dream,49,19.5,210,3950,male,2008
-Chinstrap,Dream,46.2,17.5,187,3650,female,2008
-Chinstrap,Dream,50.9,19.1,196,3550,male,2008
-Chinstrap,Dream,45.5,17,196,3500,female,2008
-Chinstrap,Dream,50.9,17.9,196,3675,female,2009
-Chinstrap,Dream,50.8,18.5,201,4450,male,2009
-Chinstrap,Dream,50.1,17.9,190,3400,female,2009
-Chinstrap,Dream,49,19.6,212,4300,male,2009
-Chinstrap,Dream,51.5,18.7,187,3250,male,2009
-Chinstrap,Dream,49.8,17.3,198,3675,female,2009
-Chinstrap,Dream,48.1,16.4,199,3325,female,2009
-Chinstrap,Dream,51.4,19,201,3950,male,2009
-Chinstrap,Dream,45.7,17.3,193,3600,female,2009
-Chinstrap,Dream,50.7,19.7,203,4050,male,2009
-Chinstrap,Dream,42.5,17.3,187,3350,female,2009
-Chinstrap,Dream,52.2,18.8,197,3450,male,2009
-Chinstrap,Dream,45.2,16.6,191,3250,female,2009
-Chinstrap,Dream,49.3,19.9,203,4050,male,2009
-Chinstrap,Dream,50.2,18.8,202,3800,male,2009
-Chinstrap,Dream,45.6,19.4,194,3525,female,2009
-Chinstrap,Dream,51.9,19.5,206,3950,male,2009
-Chinstrap,Dream,46.8,16.5,189,3650,female,2009
-Chinstrap,Dream,45.7,17,195,3650,female,2009
-Chinstrap,Dream,55.8,19.8,207,4000,male,2009
-Chinstrap,Dream,43.5,18.1,202,3400,female,2009
-Chinstrap,Dream,49.6,18.2,193,3775,male,2009
-Chinstrap,Dream,50.8,19,210,4100,male,2009
-Chinstrap,Dream,50.2,18.7,198,3775,female,2009
+game,year,platform,genre,na_million,eu_million,world_million,day1_usd_million
+Grand Theft Auto V,2013,PS3,Action,7.01,9.27,21.4,
+Grand Theft Auto: San Andreas,2004,PS2,Action,9.43,0.4,20.81,
+Grand Theft Auto V,2013,X360,Action,9.63,5.31,16.38,
+Grand Theft Auto: Vice City,2002,PS2,Action,8.41,5.49,16.15,
+Grand Theft Auto III,2001,PS2,Action,6.99,4.51,13.1,
+Grand Theft Auto V,2014,PS4,Action,3.8,5.81,11.98,
+Grand Theft Auto IV,2008,X360,Action,6.76,3.1,11.02,
+Grand Theft Auto IV,2008,PS3,Action,4.76,3.76,10.57,
+Grand Theft Auto: Liberty City Stories,2005,PSP,Action,2.9,2.83,7.72,
+Red Dead Redemption,2010,PS3,Action,2.79,2.61,6.6,
+Red Dead Redemption,2010,X360,Action,3.7,1.97,6.34,
+Grand Theft Auto V,2014,XOne,Action,2.66,2.01,5.08,
+Grand Theft Auto: Vice City Stories,2006,PSP,Action,1.7,2.02,5.08,
+The Elder Scrolls IV: Oblivion,2006,X360,Role-Playing,2.82,1.05,4.39,
+Carnival Games,2007,Wii,Misc,2.13,1.5,4.1,
+NBA 2K16,2015,PS4,Sports,2.48,0.65,3.85,
+Midnight Club 3: DUB Edition,2005,PSP,Racing,1.65,1.22,3.66,
+Grand Theft Auto: Liberty City Stories,2006,PS2,Action,1.56,1.4,3.54,
+Borderlands,2009,X360,Shooter,2.39,0.73,3.44,
+Grand Theft Auto 2,1998,PS,Action,1.13,2.07,3.42,
+Max Payne,2001,PS2,Shooter,1.99,1.05,3.31,
+L.A. Noire,2011,PS3,Adventure,1.27,1.33,3.23,
+Borderlands 2,2012,X360,Shooter,1.89,0.91,3.07,
+NBA 2K13,2012,X360,Sports,2.6,0.21,3,
+BioShock,2007,X360,Shooter,1.65,0.86,2.83,
+L.A. Noire,2011,X360,Adventure,1.52,0.94,2.72,
+Midnight Club: Street Racing,2000,PS2,Racing,2,0.47,2.63,
+NBA 2K12,2011,X360,Sports,2.31,0.14,2.62,
+Ghostbusters: The Video Game (DS Version),2009,X360,Action,1.04,1.24,2.58,
+Rockstar Games Double Pack: Grand Theft Auto III & Grand Theft Auto Vice City,2003,XB,Action,1.84,0.56,2.49,
+NBA 2K13,2012,PS3,Sports,1.72,0.44,2.48,
+NBA 2K14,2013,X360,Sports,2.1,0.2,2.47,
+Midnight Club: Los Angeles,2008,PS3,Racing,1.55,0.54,2.45,
+NBA 2K15,2014,PS4,Sports,1.46,0.54,2.38,
+Midnight Club: Los Angeles,2008,X360,Racing,1.68,0.46,2.35,
+NBA 2K16,2015,XOne,Sports,1.93,0.14,2.32,
+Grand Theft Auto,1997,PS,Action,0.79,1.35,2.32,
+Borderlands 2,2012,PS3,Shooter,1.05,0.77,2.28,
+BioShock 2,2010,X360,Shooter,1.45,0.55,2.21,
+NBA 2K12,2011,PS3,Sports,1.61,0.27,2.11,
+Borderlands,2009,PS3,Shooter,1.2,0.62,2.11,
+NBA 2K11,2010,X360,Action,1.84,0.12,2.09,
+Ghostbusters: The Video Game (DS Version),2010,PS3,Action,0.59,0.99,2.08,
+Spec Ops: Airborne Commando,2002,PS,Shooter,1.54,0.46,2.07,
+Carnival Games,2008,DS,Misc,1.23,0.64,2.05,
+NBA 2K14,2013,PS3,Sports,1.43,0.33,2.05,
+BioShock Infinite,2013,X360,Shooter,1.22,0.57,1.96,
+Grand Theft Auto: San Andreas,2005,XB,Action,1.26,0.61,1.95,
+Max Payne 3,2012,PS3,Shooter,0.59,0.92,1.9,
+NBA 2K11,2010,PS3,Action,1.41,0.21,1.8,
+Midnight Club II,2003,PS2,Racing,1.25,0.29,1.78,
+State of Emergency,2002,PS2,Action,0.86,0.67,1.76,
+BioShock Infinite,2013,PS3,Shooter,0.72,0.69,1.76,
+Rockstar Games Double Pack: Grand Theft Auto III & Grand Theft Auto Vice City,2003,PS2,Action,0.85,0.66,1.72,
+NBA 2K15,2014,XOne,Sports,1.36,0.18,1.69,
+Sid Meier's Civilization V,2010,PC,Strategy,0.98,0.52,1.69,
+Max Payne 3,2012,X360,Shooter,0.86,0.64,1.66,
+NBA 2K15,2014,X360,Sports,1.33,0.14,1.63,
+Dollar Dash,2005,PS2,Action,1.3,0.23,1.6,
+Carnival Games: Mini Golf,2008,Wii,Sports,0.87,0.56,1.58,
+Smuggler's Run,2000,PS2,Racing,0.77,0.6,1.56,
+Mafia II,2010,X360,Action,0.84,0.56,1.55,
+BioShock 2,2010,PS3,Shooter,0.85,0.47,1.55,
+Mafia II,2010,PS3,Action,0.5,0.72,1.52,
+Major League Baseball 2K5,2005,PS2,Sports,0.72,0.56,1.48,
+BioShock,2008,PS3,Shooter,0.75,0.49,1.45,
+Red Dead Revolver,2004,PS2,Shooter,0.71,0.55,1.45,
+Duke Nukem: Time to Kill,1998,PS,Shooter,0.77,0.54,1.38,
+NBA 2K15,2014,PS3,Sports,0.86,0.27,1.36,
+Grand Theft Auto: Chinatown Wars,2009,DS,Action,0.59,0.57,1.35,
+Max Payne 2: The Fall of Max Payne,2003,PS2,Shooter,0.65,0.51,1.34,
+NBA 2K14,2013,PS4,Sports,0.89,0.31,1.33,
+Midnight Club 3: DUB Edition (America weekly sales),2005,PS2,Racing,1.22,0.05,1.29,
+Manhunt,2003,PS2,Action,0.63,0.49,1.28,
+NBA 2K9,2008,X360,Sports,1,0.16,1.27,
+Rockstar Games presents Table Tennis,2007,Wii,Sports,0.39,0.73,1.27,
+Max Payne,2001,XB,Shooter,0.98,0.19,1.22,
+WWE 2K16,2015,PS4,Sports,0.41,0.6,1.2,
+WWE 2K14,2013,PS3,Sports,0.49,0.49,1.19,
+NBA 2K17,2016,PS4,Sports,0.83,0.14,1.19,
+Midnight Club 3: DUB Edition Remix,2006,PS2,Racing,0.97,0.04,1.16,
+Red Dead Redemption: Undead Nightmare,2010,PS3,Action,0.44,0.46,1.15,
+Action Bass,2000,PS,Action,0.64,0.43,1.14,
+Royal Palace of White Sword and The City of Gentiles,2005,PS2,Role-Playing,0,0.51,1.14,
+WWE 2K15,2014,PS4,Sports,0.38,0.56,1.13,
+WWE 2K14,2013,X360,Sports,0.64,0.39,1.13,
+Grand Theft Auto V,2015,PC,Action,0.36,0.64,1.08,
+Grand Theft Auto: Chinatown Wars,2009,PSP,Action,0.28,0.5,1.08,
+Red Dead Redemption: Undead Nightmare,2010,X360,Action,0.57,0.39,1.07,
+Bully: Scholarship Edition,2008,X360,Action,0.53,0.4,1.07,
+Dora the Explorer: Dora Saves the Mermaids,2007,DS,Platform,0.97,0.01,1.06,
+Midnight Club: LA Remix,2008,PSP,Racing,0.52,0.28,0.99,
+Grand Theft Auto: San Andreas,2005,PC,Action,0,0.92,0.98,
+NBA 2K10,2009,X360,Sports,0.88,0.02,0.97,
+Grand Theft Auto: Vice City Stories,2007,PS2,Action,0.78,0.03,0.97,
+NBA 2K16,2015,X360,Sports,0.77,0.1,0.97,
+Evolve,2015,PS4,Shooter,0.35,0.41,0.95,
+Bully,2006,PS2,Action,0.75,0.03,0.94,
+Nickelodeon Fit,2010,Wii,Sports,0.78,0.09,0.93,
+Borderlands 2,2012,PC,Shooter,0.42,0.41,0.93,
+Grand Theft Auto IV,2008,PC,Action,0.01,0.79,0.88,
+NBA 2K6,2005,PS2,Action,0.43,0.34,0.88,
+NBA 2K14,2013,XOne,Sports,0.7,0.11,0.87,
+NBA 2K8,2007,X360,Sports,0.79,0,0.85,
+WWE 2K15,2014,PS3,Sports,0.36,0.35,0.85,
+NBA 2K10,2009,PS3,Sports,0.75,0.01,0.84,
+Duke Nukem Forever,2011,X360,Shooter,0.52,0.25,0.84,
+Borderlands: The Handsome Collection,2015,PS4,Shooter,0.36,0.32,0.84,
+Borderlands 2,2014,PSV,Shooter,0.43,0.21,0.83,
+Sid Meier's Civilization Revolution,2008,X360,Strategy,0.58,0.17,0.83,
+NBA 2K16,2015,PS3,Sports,0.44,0.19,0.8,
+Motocross Mania,2001,PS,Racing,0.44,0.3,0.79,
+Sid Meier's Civilization Revolution,2008,PS3,Strategy,0.49,0.19,0.79,
+NBA 2K7,2006,PS2,Sports,0.65,0.02,0.78,
+Duke Nukem Forever,2011,PS3,Shooter,0.33,0.31,0.77,
+Rockstar Games presents Table Tennis,2006,X360,Sports,0.28,0.39,0.76,
+Borderlands: The Pre-Sequel,2014,X360,Shooter,0.46,0.22,0.75,
+Midnight Club 3: DUB Edition,2005,XB,Racing,0.61,0.1,0.74,
+XCOM: Enemy Unknown,2012,PC,Strategy,0.26,0.36,0.72,
+Top Spin 4,2011,PS3,Sports,0.17,0.4,0.71,
+WWE 2K15,2014,X360,Sports,0.38,0.26,0.69,
+The Darkness,2007,PS3,Shooter,0.2,0.34,0.67,
+BioShock Infinite,2013,PC,Shooter,0.28,0.3,0.67,
+Borderlands: The Pre-Sequel,2014,PS3,Shooter,0.25,0.26,0.67,
+Pro Pinball: Big Race USA,1999,PS,Simulation,0.37,0.25,0.66,
+Max Payne 2: The Fall of Max Payne,2003,XB,Shooter,0.47,0.15,0.64,
+NBA 2K17,2016,XOne,Sports,0.54,0.04,0.64,
+XCOM: Enemy Unknown,2012,X360,Strategy,0.36,0.23,0.64,
+Evolve,2015,XOne,Shooter,0.36,0.2,0.62,
+NBA 2K9,2008,PS3,Sports,0.56,0,0.61,
+New Carnival Games,2010,Wii,Misc,0.35,0.21,0.61,
+NBA 2K8,2007,PS2,Sports,0.5,0.02,0.6,
+XCOM: Enemy Unknown,2012,PS3,Strategy,0.24,0.25,0.6,
+Go Diego Go! Great Dinosaur Rescue,2008,Wii,Action,0.53,0.02,0.59,
+Top Spin 3,2008,Wii,Action,0.15,0.37,0.58,
+WWE 2K16,2015,XOne,Sports,0.31,0.22,0.58,
+NBA 2K7,2006,X360,Sports,0.53,0,0.58,
+WWE 2K16,2015,PS3,Sports,0.21,0.27,0.58,
+Top Spin 3,2008,PS3,Action,0.08,0.37,0.57,
+Dora The Explorer: Dora Saves the Snow Princess,2008,Wii,Platform,0.5,0.03,0.57,
+Spec Ops: The Line,2012,PS3,Shooter,0.19,0.25,0.57,
+Top Spin 3,2008,X360,Action,0.09,0.4,0.57,
+Manhunt 2,2007,PS2,Action,0.27,0.21,0.56,
+Major League Baseball 2K5,2005,XB,Sports,0.52,0.02,0.56,
+WWE 2K15,2014,XOne,Sports,0.28,0.23,0.56,
+NBA 2K8,2007,PS3,Sports,0.5,0.01,0.55,
+Red Dead Revolver,2004,XB,Shooter,0.4,0.12,0.55,
+Manhunt 2,2007,Wii,Action,0.25,0.23,0.54,
+Oni,2001,PS2,Action,0.26,0.2,0.53,
+The Warriors,2005,PS2,Action,0.44,0.02,0.53,
+Go Diego Go! Safari Rescue,2008,Wii,Action,0.48,0.01,0.53,
+Bully: Scholarship Edition,2008,Wii,Action,0.17,0.29,0.52,
+Major League Baseball 2K10,2010,X360,Sports,0.47,0,0.51,
+NBA 2K11,2010,Wii,Action,0.47,0.01,0.51,
+The BIGS,2007,PS2,Sports,0.25,0.19,0.51,
+Midnight Club II,2003,XB,Racing,0.42,0.06,0.5,
+WWE 2K16,2015,X360,Sports,0.27,0.19,0.5,
+Major League Baseball 2K12,2012,X360,Sports,0.47,0,0.5,
+Go Diego Go! Great Dinosaur Rescue,2008,DS,Action,0.44,0.01,0.48,
+Nickelodeon Team Umizoomi,2011,DS,Action,0.45,0,0.48,
+Major League Baseball 2K13,2013,X360,Sports,0.44,0,0.47,
+Sid Meier's Civilization Revolution,2008,DS,Strategy,0.38,0.03,0.46,
+Dora The Explorer: Dora Saves the Snow Princess,2008,DS,Platform,0.27,0.16,0.46,
+NBA 2K13,2012,Wii,Sports,0.39,0.03,0.45,
+Major League Baseball 2K11,2011,X360,Sports,0.4,0.03,0.45,
+The Darkness,2007,X360,Shooter,0.36,0.04,0.44,
+Dora the Explorer: Dora Puppy,2009,DS,Misc,0.39,0.01,0.43,
+Spec Ops: Covert Assault,2001,PS,Shooter,0.24,0.16,0.43,
+Spec Ops: The Line,2012,X360,Shooter,0.21,0.19,0.43,
+Max Payne 3,2012,PC,Shooter,0.15,0.22,0.43,
+NHL 2K6,2005,PS2,Sports,0.21,0.16,0.42,
+Top Spin 4,2011,X360,Sports,0.15,0.23,0.42,
+NBA 2K11,2010,PSP,Action,0.39,0,0.42,
+BioShock,2007,PC,Shooter,0.01,0.39,0.41,
+Grudge Warriors,1999,PS,Action,0.23,0.16,0.41,
+NBA 2K11,2010,PS2,Action,0.34,0.01,0.41,
+NBA 2K9,2008,PS2,Sports,0.34,0.01,0.41,
+Duke Nukem Forever,2011,PC,Shooter,0.18,0.17,0.41,
+Borderlands: The Handsome Collection,2015,XOne,Shooter,0.24,0.13,0.41,
+NBA 2K10,2009,PS2,Sports,0.33,0.01,0.4,
+Mafia II,2010,PC,Action,0.17,0.17,0.4,
+Fantastic Four: Rise of the Silver Surfer,2007,PS2,Action,0.19,0.15,0.39,
+NBA 2K10,2009,Wii,Sports,0.36,0,0.39,
+The Darkness II,2012,X360,Shooter,0.24,0.12,0.39,
+Thrasher Presents: Skate and Destroy,1998,PS,Sports,0.22,0.15,0.39,
+NBA 2K7,2006,PS3,Sports,0.3,0.04,0.38,
+Dora The Explorer: Dora Saves the Snow Princess,2008,PS2,Platform,0.19,0.15,0.38,
+The BIGS,2007,Wii,Sports,0.34,0,0.37,
+Sid Meier's Civilization: Beyond Earth,2014,PC,Strategy,0.11,0.22,0.37,
+NHL 2K10,2009,Wii,Sports,0.33,0.01,0.36,
+NBA 2K6,2005,XB,Action,0.27,0.08,0.36,
+NBA 2K12,2011,Wii,Sports,0.3,0.03,0.36,
+Disney's The Haunted Mansion,2003,PS2,Platform,0.18,0.14,0.36,
+NHL 2K10,2009,PS2,Sports,0.17,0.14,0.36,
+Wonder Pets! Save the Animals!,2008,DS,Adventure,0.33,0,0.36,
+College Hoops 2K8,2007,PS2,Sports,0.17,0.13,0.35,
+The Darkness II,2012,PS3,Shooter,0.14,0.14,0.33,
+"Carnival Games: Monkey See, Monkey Do!",2011,X360,Misc,0.14,0.16,0.33,
+Major League Baseball 2K6,2006,XB,Sports,0.24,0.07,0.33,
+NBA 2K10,2009,PSP,Sports,0.3,0,0.32,
+Prey,2006,X360,Shooter,0.27,0.03,0.32,
+Birthday Party Bash,2009,Wii,Misc,0.3,0,0.32,
+"Go, Diego, Go!: Great Dinosaur Rescue",2008,PS2,Action,0.16,0.12,0.32,
+Manhunt 2,2007,PSP,Action,0.04,0.18,0.32,
+KISS Pinball,2001,PS,Action,0.17,0.12,0.31,
+Bass Hunter 64,1999,N64,Sports,0.25,0.06,0.31,
+Monster Truck Madness 64,1999,N64,Racing,0.24,0.06,0.3,
+The BIGS 2,2009,Wii,Sports,0.26,0.01,0.29,
+The Bureau: XCOM Declassified,2013,PS3,Shooter,0.08,0.16,0.29,
+Ford Mustang: The Legend Lives,2005,PS2,Racing,0.14,0.11,0.29,
+Borderlands: The Pre-Sequel,2014,PC,Shooter,0.11,0.15,0.29,
+The Warriors,2005,XB,Action,0.21,0.06,0.28,
+NHL 2K11,2010,Wii,Sports,0.24,0.02,0.28,
+The Warriors,2007,PSP,Action,0.23,0.02,0.28,
+NBA 2K12,2011,PSP,Sports,0.22,0.03,0.28,
+Q-Ball: Billiards Master,2000,PS2,Sports,0.13,0.1,0.27,
+Major League Baseball 2K10,2010,Wii,Sports,0.25,0,0.27,
+Dora the Explorer: Dora Saves the Crystal Kingdom,2009,Wii,Misc,0.24,0.01,0.27,
+The BIGS,2007,X360,Sports,0.18,0.08,0.27,
+Major League Baseball 2K9,2009,Wii,Sports,0.25,0,0.27,
+Don King Boxing,2009,Wii,Sports,0.14,0.1,0.27,
+All-Pro Football 2K8,2007,X360,Sports,0.24,0,0.26,
+Rune: Viking Warlord,2001,PS2,Action,0.13,0.1,0.26,
+Ford Racing 3,2004,PS2,Racing,0.13,0.1,0.26,
+The Elder Scrolls IV: Oblivion,2006,PC,Role-Playing,0.01,0.2,0.26,
+The Backyardigans,2009,DS,Adventure,0.24,0,0.26,
+Nickelodeon Dance,2011,Wii,Misc,0.23,0.01,0.26,
+Surfing H3O,2000,PS2,Sports,0.12,0.1,0.25,
+Don King Presents: Prizefighter,2008,X360,Sports,0.14,0.08,0.25,
+Wheel of Fortune,1997,N64,Misc,0.2,0.05,0.25,
+L.A. Noire: The Complete Edition,2011,PC,Adventure,0.08,0.13,0.25,
+Ghost Rider,2007,PSP,Action,0.22,0,0.24,
+Grand Theft Auto,2004,GBA,Action,0.17,0.06,0.24,
+The Bureau: XCOM Declassified,2013,X360,Shooter,0.1,0.12,0.24,
+New Carnival Games,2010,DS,Misc,0.16,0.05,0.23,
+NBA 2K6,2005,X360,Action,0.21,0.01,0.23,
+Major League Baseball 2K10,2010,PS2,Sports,0.11,0.09,0.23,
+Mafia,2004,XB,Action,0.17,0.05,0.23,
+Spec Ops: The Line,2012,PC,Shooter,0.11,0.09,0.23,
+Battleborn,2016,PS4,Shooter,0.09,0.08,0.22,
+Saltwater Sportfishing,2001,PS,Sports,0.12,0.08,0.22,
+College Hoops 2K7,2006,X360,Sports,0.2,0,0.21,
+The BIGS 2,2009,X360,Sports,0.19,0.01,0.21,
+NHL 2K6,2005,XB,Sports,0.16,0.05,0.21,
+World Poker Tour,2005,PS2,Misc,0.1,0.08,0.21,
+Major League Baseball 2K11,2011,PS3,Sports,0.15,0.03,0.2,
+Midnight Club 3: DUB Edition Remix,2006,XB,Racing,0.15,0.04,0.2,
+XCOM 2,2016,PC,Strategy,0.09,0.1,0.2,
+"Ni Hao, Kai-lan: New Year's Celebration",2009,DS,Misc,0.19,0,0.2,
+The BIGS 2,2009,PS2,Sports,0.1,0.08,0.2,
+BioShock The Collection,2016,PS4,Shooter,0.05,0.11,0.2,
+Sid Meier's Pirates!,2007,PSP,Strategy,0.16,0.01,0.2,
+Family Guy,2006,PSP,Action,0.18,0,0.2,
+"Ni Hao, Kai-lan: Super Game Day",2009,Wii,Misc,0.18,0,0.19,
+Manhunt,2004,XB,Action,0.14,0.04,0.19,
+Major League Baseball 2K12,2012,PS3,Sports,0.18,0,0.19,
+NBA 2K11,2010,PC,Action,0.18,0,0.19,
+Major League Baseball 2K10,2010,PS3,Sports,0.17,0,0.18,
+Close Combat: First to Fight,2005,XB,Shooter,0.14,0.04,0.18,
+Ringling Bros. and Barnum & Bailey Circus,2009,Wii,Action,0.17,0,0.18,
+Evolve,2015,PC,Shooter,0.07,0.1,0.18,
+Borderlands,2009,PC,Shooter,0.01,0.14,0.18,
+Ball Breakers,2000,PS,Action,0.1,0.07,0.18,
+College Hoops 2K7,2007,PS3,Sports,0.16,0,0.18,
+College Hoops 2K8,2007,X360,Sports,0.16,0,0.18,
+Major League Baseball 2K6,2006,GC,Sports,0.13,0.03,0.17,
+NHL 2K9,2008,X360,Sports,0.15,0.01,0.17,
+Ringling Bros. and Barnum & Bailey: Circus Friends,2009,DS,Action,0.16,0,0.17,
+Top Spin 2,2006,X360,Sports,0.15,0.01,0.17,
+Sid Meier's Civilization IV,2005,PC,Strategy,0.02,0.12,0.17,
+State of Emergency,2003,XB,Action,0.13,0.04,0.17,
+"Go, Diego, Go! Safari Rescue",2007,DS,Adventure,0.15,0.01,0.17,
+Sid Meier's Pirates!,2010,Wii,Strategy,0.13,0.02,0.16,
+Dungeon Siege: Throne of Agony,2006,PSP,Role-Playing,0.13,0.02,0.16,
+Major League Baseball 2K12,2012,Wii,Sports,0.15,0,0.16,
+The BIGS,2007,PS3,Sports,0.15,0,0.16,
+Major League Baseball 2K11,2011,Wii,Sports,0.15,0,0.16,
+NBA 2K12,2011,PC,Sports,0.09,0.05,0.16,
+Amped 3,2005,X360,Sports,0.13,0.02,0.16,
+Nicktoons: MLB,2011,Wii,Sports,0.15,0,0.16,
+Top Spin 4,2011,Wii,Sports,0.05,0.09,0.16,
+All-Pro Football 2K8,2007,PS3,Sports,0.14,0,0.15,
+NHL 2K10,2009,PS3,Sports,0.13,0.01,0.15,
+Major League Baseball 2K10,2010,DS,Sports,0.14,0,0.15,
+Fantastic Four: Rise of the Silver Surfer,2007,PS3,Action,0.12,0.02,0.15,
+Serious Sam,2002,XB,Shooter,0.11,0.03,0.15,
+Space Station Silicon Valley,1997,N64,Adventure,0.12,0.03,0.15,
+Major League Baseball 2K13,2013,PS3,Sports,0.14,0,0.15,
+Baseball Blast!,2009,Wii,Sports,0.14,0,0.15,
+NHL 2K10,2009,X360,Sports,0.11,0.02,0.15,
+The Da Vinci Code,2006,PS2,Action,0.07,0.05,0.14,
+Sid Meier's Pirates!,2005,XB,Strategy,0.11,0.03,0.14,
+The Darkness II,2012,PC,Shooter,0.1,0.03,0.14,
+College Hoops 2K8,2007,PS3,Sports,0.13,0,0.14,
+NBA 2K13,2012,WiiU,Sports,0.08,0.04,0.14,
+Let's Cheer,2011,X360,Misc,0.12,0,0.14,
+Major League Baseball 2K8,2008,Wii,Sports,0.13,0,0.14,
+NHL 2K8,2007,X360,Sports,0.11,0.01,0.13,
+NHL 2K9,2008,PS3,Sports,0.11,0.01,0.13,
+NHL 2K9,2008,PS2,Sports,0.07,0.05,0.13,
+The BIGS 2,2009,PS3,Sports,0.12,0,0.13,
+Nicktoons: MLB,2011,X360,Sports,0.12,0,0.13,
+Borderlands: Double Game Add-On Pack,2010,X360,Shooter,0.1,0.02,0.13,
+City Crisis,2001,PS2,Simulation,0.06,0.05,0.13,
+Torino 2006,2006,PS2,Sports,0.06,0.05,0.13,
+The Stronghold Collection,2009,PC,Strategy,0.03,0.08,0.13,
+Battleborn,2016,XOne,Shooter,0.08,0.04,0.13,
+NHL 2K7,2006,PS3,Sports,0.11,0,0.12,
+Major League Baseball 2K8 Fantasy All-Stars,2008,DS,Sports,0.11,0,0.12,
+Zathura,2005,PS2,Adventure,0.06,0.05,0.12,
+Dora the Explorer: Dora Saves the Mermaids,2008,PS2,Platform,0.06,0.05,0.12,
+Grand Theft Auto: San Andreas,2008,X360,Action,0.08,0.03,0.12,
+College Hoops 2K6,2006,X360,Sports,0.11,0,0.12,
+Fantastic Four: Rise of the Silver Surfer,2007,X360,Action,0.1,0.01,0.12,
+Nickelodeon Dance,2011,X360,Misc,0.08,0.02,0.11,
+Dora's Big Birthday Adventure,2010,Wii,Misc,0.1,0.01,0.11,
+The BIGS,2007,PSP,Sports,0.1,0,0.11,
+Martian Gothic: Unification,2001,PS,Adventure,0.06,0.04,0.11,
+"Grand Theft Auto: Mission Pack #1, London 1969",1998,PS,Adventure,0.06,0.04,0.11,
+Top Spin,2005,PS2,Sports,0.05,0.04,0.1,
+Motocross Mania 3,2004,PS2,Racing,0.05,0.04,0.1,
+Nicktoons: MLB,2011,DS,Sports,0.1,0,0.1,
+Dora's Cooking Club,2010,DS,Misc,0.08,0.01,0.1,
+Dora & Kai-Lan's Pet Shelter,2011,DS,Strategy,0.08,0.01,0.1,
+Disney's The Haunted Mansion,2003,GC,Platform,0.08,0.02,0.1,
+NHL 2K6,2005,X360,Sports,0.09,0,0.1,
+College Hoops 2K6,2005,XB,Sports,0.07,0.02,0.1,
+The BIGS 2,2009,PSP,Sports,0.09,0,0.1,
+Major League Baseball 2K11,2011,DS,Sports,0.09,0,0.1,
+Ghostbusters: The Video Game (DS Version),2010,PC,Action,0,0.08,0.09,
+Scaler,2004,PS2,Platform,0.05,0.04,0.09,
+Ford Mustang: The Legend Lives,2005,XB,Racing,0.07,0.02,0.09,
+Dora the Explorer: Dora Saves the Crystal Kingdom,2009,PS2,Misc,0.05,0.04,0.09,
+NBA 2K16,2015,PC,Sports,0.02,0.06,0.09,
+NHL 2K8,2007,PS3,Sports,0.08,0.01,0.09,
+Dora's Big Birthday Adventure,2010,DS,Misc,0.08,0.01,0.09,
+Disney's The Haunted Mansion,2003,XB,Platform,0.07,0.02,0.09,
+Beaterator,2009,PSP,Misc,0.06,0.02,0.09,
+Carnival Games: Wild West 3D,2011,3DS,Misc,0.06,0.02,0.09,
+MLB Superstars,2008,Wii,Sports,0.08,0,0.09,
+Major League Baseball 2K12,2012,PSP,Sports,0.08,0,0.09,
+MLB 2K9 Fantasy All-Stars,2009,DS,Sports,0.08,0,0.09,
+Ford Racing 3,2004,XB,Racing,0.07,0.02,0.09,
+Major League Baseball 2K7,2007,PSP,Sports,0.08,0,0.09,
+Royal Palace of White Sword and The City of Gentiles,2005,XB,Role-Playing,0.06,0.02,0.09,
+Don King Boxing,2009,DS,Sports,0.06,0.01,0.08,
+Major League Baseball 2K12,2012,DS,Sports,0.08,0,0.08,
+NHL 2K7,2006,X360,Sports,0.07,0,0.08,
+Major League Baseball 2K11,2011,PC,Sports,0.06,0.01,0.08,
+Fatal Frame III: The Tormented,2005,PS2,Action,0.04,0.03,0.08,
+Diego's Build & Rescue,2010,DS,Action,0.07,0,0.08,
+Smuggler's Run: Warzones,2002,GC,Misc,0.06,0.02,0.08,
+BioShock The Collection,2016,XOne,Shooter,0.03,0.04,0.08,
+MLB Front Office Manager,2009,PS3,Sports,0.07,0,0.08,
+"Ni Hao, Kai-lan: Super Game Day",2009,PS2,Misc,0.04,0.03,0.08,
+Monkey Hero,1998,PS,Action,0.04,0.03,0.08,
+Alexi Lalas International Soccer,1998,PS,Sports,0.04,0.03,0.07,
+MLB Front Office Manager,2009,X360,Sports,0.06,0,0.07,
+NHL 2K9,2008,Wii,Sports,0.06,0,0.07,
+Battleborn,2016,PC,Shooter,0.03,0.03,0.07,
+Sudoku Fever,2006,GBA,Puzzle,0.05,0.02,0.07,
+Major League Baseball 2K10,2010,PSP,Sports,0.06,0,0.07,
+Tokobot,2005,PSP,Platform,0.06,0,0.07,
+Wings of War,2004,XB,Simulation,0.05,0.01,0.06,
+World Poker Tour,2005,XB,Misc,0.05,0.01,0.06,
+Call of Cthulhu: Dark Corners of the Earth,2005,XB,Adventure,0.05,0.01,0.06,
+Serious Sam II,2005,XB,Shooter,0.05,0.01,0.06,
+JoJo's Bizarre Adventure: All Star Battle,2012,3DS,Fighting,0.06,0,0.06,
+Splat Renegade Paintball,2005,XB,Sports,0.04,0.01,0.06,
+MLB Power Pros 2008,2008,DS,Sports,0.05,0,0.06,
+NBA 2K17,2016,X360,Sports,0.04,0,0.05,
+Major League Baseball 2K11,2011,PSP,Sports,0.05,0,0.05,
+The Bureau: XCOM Declassified,2013,PC,Shooter,0,0.05,0.05,
+The BIGS 2,2009,DS,Sports,0.05,0,0.05,
+Top Spin 2,2006,DS,Sports,0.05,0,0.05,
+Major League Baseball 2K11,2011,PS2,Sports,0.02,0.02,0.05,
+NBA 2K17,2016,PS3,Sports,0.03,0.01,0.05,
+Mafia,2002,PC,Action,0,0.04,0.05,
+Fantastic Four: Rise of the Silver Surfer,2007,Wii,Action,0.04,0.01,0.05,
+Fantastic Four: Rise of the Silver Surfer,2007,DS,Action,0.04,0,0.05,
+Torino 2006,2006,XB,Sports,0.03,0.01,0.04,
+World Poker Tour,2006,PSP,Misc,0.04,0,0.04,
+Major League Baseball 2K12,2012,PC,Sports,0.04,0,0.04,
+XCOM 2,2016,PS4,Strategy,0.01,0.02,0.04,
+Shattered Union,2005,XB,Strategy,0.03,0.01,0.04,
+MLB 2K12 / NBA 2K12 Combo Pack,2012,X360,Sports,0.04,0,0.04,
+Grand Theft Auto: Vice City,2003,PC,Action,0,0.03,0.04,
+Go Diego Go!: Safari Rescue,2008,PS2,Action,0.02,0.02,0.04,
+The Da Vinci Code,2006,XB,Action,0.03,0.01,0.04,
+Dora's Big Birthday Adventure,2010,PS2,Misc,0.02,0.01,0.04,
+Sid Meier's Railroads!,2006,PC,Simulation,0.01,0.03,0.04,
+Civilization Beyond Earth: Rising Tide,2015,PC,Strategy,0,0.04,0.04,
+Scaler,2004,GC,Platform,0.03,0.01,0.04,
+Prey,2006,PC,Shooter,0,0.03,0.03,
+NBA 2K13,2012,PC,Sports,0,0.02,0.03,
+Royal Palace of White Sword and The City of Gentiles,2009,PC,Role-Playing,0,0.02,0.03,
+Max Payne,2003,GBA,Shooter,0.02,0.01,0.03,
+Max Payne 2: The Fall of Max Payne,2003,PC,Shooter,0,0.02,0.03,
+NBA 2K7,2006,XB,Sports,0.02,0.01,0.03,
+Bully: Scholarship Edition,2008,PC,Action,0,0.02,0.03,
+Stronghold 2 Deluxe,2005,PC,Strategy,0,0.02,0.02,
+Max Payne,2001,PC,Shooter,0,0.02,0.02,
+Zathura,2005,XB,Adventure,0.02,0,0.02,
+Motocross Mania 3,2005,XB,Racing,0.01,0,0.02,
+Stronghold Legends,2006,PC,Strategy,0,0.01,0.02,
+Big Bass Fishing,2002,PS,Action,0,0,0.02,
+XCOM 2,2016,XOne,Strategy,0.01,0.01,0.02,
+Sid Meier's Civilization Revolution 2+,2015,PSV,Strategy,0,0,0.02,
+Serious Sam II,2005,PC,Shooter,0,0.01,0.01,
+World Poker Tour,2005,GBA,Misc,0.01,0,0.01,
+Grand Theft Auto III,2002,PC,Action,0,0.01,0.01,
+NHL 2K7,2006,XB,Sports,0.01,0,0.01,
+Grand Theft Auto V,2013,All,Action,,,,815.7
+Grand Theft Auto VI,2026,All,Action,,,,3790
