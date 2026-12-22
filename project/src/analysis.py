@@ -88,3 +88,20 @@ ax.bar_label(bars, fmt="%.1f", padding=4)
 ax.set_ylim(0, gta6 * 1.15)
 save(fig, ax, "02_gta_launch.png", "GTA V и GTA VI на старте продаж",
      "Игра и период сравнения", "Розничные продажи, млн долларов США")
+
+fig, ax = plt.subplots()
+ax.hist(values, bins=20, color="teal", edgecolor="white")
+save(fig, ax, "03_sales_histogram.png", "Распределение продаж игр Take-Two",
+     "Мировые продажи версии, млн копий", "Число версий")
+
+fig, ax = plt.subplots()
+ax.scatter(table[:, 0], table[:, 1], alpha=0.55, color="teal", label="Версии игр Take-Two")
+gta = [row for row in games if row["game"] == "Grand Theft Auto V"]
+for row in gta:
+    x, y = row["na_million"], row["eu_million"]
+    ax.scatter(x, y, color="#aa3668")
+    ax.annotate("GTA V " + row["platform"], (x, y), xytext=(5, 5), textcoords="offset points")
+ax.margins(0.18)
+ax.legend()
+save(fig, ax, "04_regions.png", "Продажи версий игр по регионам",
+     "Северная Америка, млн копий", "Европа, млн копий")
