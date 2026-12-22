@@ -2,14 +2,16 @@ import csv
 
 
 def load_data(path):
+    launches = {}
+    games = []
     with open(path, encoding="utf-8") as file:
-        data = list(csv.DictReader(file))
-
-    rows = []
-    for row in data:
-        if row["body_mass_g"] in ("", "NA") or row["flipper_length_mm"] in ("", "NA"):
-            continue
-        row["mass"] = float(row["body_mass_g"])
-        row["flipper"] = float(row["flipper_length_mm"])
-        rows.append(row)
-    return len(data), rows
+        for row in csv.DictReader(file):
+            if row["day1_usd_million"]:
+                launches[row["game"]] = float(row["day1_usd_million"])
+            else:
+                row["year"] = int(row["year"])
+                row["world_million"] = float(row["world_million"])
+                row["na_million"] = float(row["na_million"])
+                row["eu_million"] = float(row["eu_million"])
+                games.append(row)
+    return launches, games
